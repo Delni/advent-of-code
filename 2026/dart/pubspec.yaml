@@ -1,0 +1,7 @@
+name: advent_of_code_2026
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+dependencies:
+  path: ^1.8.0
+dev_dependencies:
+  test: ^1.24.9
