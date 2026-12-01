@@ -14,7 +14,7 @@ abstract class AbstractDay<T>(
     abstract fun part2(input: List<String>): T
 
     fun runWithTest() {
-        val testInput = readInput("Day${day}_test", year)
+        val testInput = readInput("day${day}_test", year)
         val testResult1 = part1(testInput)
         val testResult2 = part2(testInput)
         assert(testValue1?.let { testResult1 == testValue1 } != false) {
@@ -29,7 +29,7 @@ abstract class AbstractDay<T>(
     fun run() {
         println(titleBuilder("DAY $day: $title"))
         try {
-            val input = readInput("Day${day}", year)
+            val input = readInput("day${day}", year)
             println(outputBuilder("Part 01", "${part1(input)}"))
             println(outputBuilder("Part 02", "${part2(input)}"))
         } catch (e: FileNotFoundException) {

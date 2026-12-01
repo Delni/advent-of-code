@@ -3,7 +3,7 @@ import sleep from 'sleep'
 import chalk, {Chalk} from 'chalk';
 
 // #region State variable
-const input = readInput('Day01').split("\n\n")
+const input = readInput('day01').split("\n\n")
 	.map(it => it.split("\n"))
 	.map(it => it.map(that => parseInt(that)))
 let maxWeight = [0,0,0]
