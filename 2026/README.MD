@@ -14,7 +14,7 @@ dart run lib/dayNN.dart
   - [ ] Day 1: [Dusty Shed](https://adventofcode.com/2026/day/1)
   - [ ] Day 2: [Fulminating Farmland](https://adventofcode.com/2026/day/2)
   - [ ] Day 3: [Foggy Forest](https://adventofcode.com/2026/day/3)
-  - [ ] Day 4: [TBD](https://adventofcode.com/2026/day/4)
+  - [ ] Day 4: [Perilous Pier](https://adventofcode.com/2026/day/4)
   - [ ] Day 5: [TBD](https://adventofcode.com/2026/day/5)
   - [ ] Day 6: [TBD](https://adventofcode.com/2026/day/6)
   - [ ] Day 7: [TBD](https://adventofcode.com/2026/day/7)
